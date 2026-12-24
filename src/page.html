@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Sunset Heat • Costa Dorada</title>
+<style>/*styles*/</style>
+</head>
+<body>
+<div id="boot"><div>Sunset <em>Heat</em><small id="loading">Loading Costa Dorada</small></div></div>
+<canvas id="view"></canvas>
+<div id="vignette"></div>
+<div id="hud">
+ <div id="left">
+  <div id="brand"><svg viewBox="0 0 88 74" aria-hidden="true"><defs><linearGradient id="disc" x2="0" y2="1"><stop stop-color="#fff286"/><stop offset=".46" stop-color="#ff9565"/><stop offset="1" stop-color="#ff247a"/></linearGradient><clipPath id="cuts"><path d="M0 0h90v35H0zM0 37h90v6H0zM0 46h90v5H0zM0 54h90v4H0zM0 62h90v3H0zM0 69h90v2H0z"/></clipPath></defs><circle cx="42" cy="37" r="35" fill="url(#disc)" clip-path="url(#cuts)"/><path fill="#231931" d="M19 71Q28 58 30 34L23 47 24 41 17 49Q16 38 26 33L12 36 15 33 4 36Q10 25 26 29L18 23 20 22 10 19Q21 15 30 27Q33 14 47 12L38 20 41 20 34 28Q48 21 58 32L48 30 50 33 35 32Q47 36 45 51L40 42 40 46 33 35Q33 56 26 71Z"/></svg><em>Sunset <strong>Heat</strong></em></div>
+  <div id="job"><div id="icon"><svg viewBox="0 0 24 24"><path d="M4 20V4m1 1q4-2 8 0t7 0v10q-3 2-7 0t-8 0" stroke="currentColor" stroke-width="2" fill="none"/><path d="M6 5h5v5H6zm5 5h5v5h-5zm5-4h4v5h-4z" fill="currentColor"/></svg></div><div><b id="mission">Pier Pressure</b><div id="objective">Reach the pier</div></div></div>
+ </div>
+ <div id="right">
+  <div id="stats"><div id="stars"></div><div id="money"><i>$</i><span id="cash">12,450</span></div></div>
+  <button id="sound" aria-label="Toggle audio" title="Audio (V)"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><path id="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <button id="pause" aria-label="Pause" title="Pause (Esc)"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5.5 5h4.6v14H5.5zm8.4 0h4.6v14h-4.6z"/></svg></button>
+ </div>
+ <div id="waypoint"><div id="distance">180 m</div><svg viewBox="0 0 50 27"><path fill="#ffdc58" d="M0 1l25 11L50 1v12L25 26 0 13Z"/></svg></div>
+ <button id="minimap" title="Map (M)" aria-label="City map"><canvas id="radar" width="440" height="440"></canvas></button>
+ <div id="area">Ocean Drive</div>
+ <div id="dial">
+  <canvas id="gauge" width="540" height="386"></canvas>
+  <div id="velocity"><span id="speed">000</span><small>MPH</small></div>
+  <div id="gear">N</div>
+  <div id="nitro"><svg viewBox="0 0 18 24"><path fill="currentColor" d="M9 1h8l-6 9h6L4 24l3-11H1z"/></svg><div><i id="tank"></i></div></div>
+ </div>
+ <div id="services"><button hidden id="buy"></button><button hidden id="visit"></button></div>
+ <div id="condition"></div>
+ <div id="tips"></div>
+ <div id="alert"></div><div id="timer"></div>
+ <div id="touch"><div><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button><button data-key="KeyF">F</button><button data-key="KeyC">C</button><button id="switch" data-key="KeyJ" hidden>J</button></div><div><button data-key="ShiftLeft">⚡</button><button data-key="Space">●</button><button data-key="KeyS">▼</button><button data-key="KeyW">▲</button></div></div>
+</div>
+<div id="menu" hidden>
+ <section>
+  <div id="overline">COSTA DORADA</div>
+  <h1>Paused</h1>
+  <h2 id="brief"></h2><p id="details"></p>
+  <div id="controls"></div>
+  <div id="actions"><button id="resume">Resume</button><button id="reset">Reset car</button><button id="free">Free roam</button></div>
+ </section>
+ <div id="mapPanel"><canvas id="map" width="660" height="990"></canvas><div> <b>◆</b> Destination &nbsp; <span>▲</span> You &nbsp; • &nbsp; Click a street to set GPS</div><p>Ocean Drive &nbsp; H Home · G Garage · D Dealer · S Shop · P Police</p></div>
+</div>
+<noscript>Please enable JavaScript to play.</noscript>
+<script>addEventListener("error",()=>{if(!document.body.dataset.ready)document.getElementById("loading").textContent="Unable to start. Check that WebGL 2 is enabled."})</script>
+<script>/*bundle*/</script>
+</body></html>

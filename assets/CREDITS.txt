@@ -1,0 +1,65 @@
+Sunset Heat
+Ferrari 458 Italia by vicent091036, Creative Commons Attribution 4.0
+https://sketchfab.com/3d-models/ferrari-458-italia-57bf6cc56931426e87494f554df1dab6
+https://creativecommons.org/licenses/by/4.0/
+Model distributed via https://threejs.org/examples/models/gltf/ferrari.glb
+Game adaptations include new shaders, a license plate, lights, instruments,
+an animated driver, steering and suspension, and collision deformation.
+
+CC0 assets
+Casual Walker LOD0 and LOD2 by tevy, https://tevy.dev/models/casual-walker
+Industrial Sunset (Pure Sky) by Jarod Guest and Sergej Majboroda, https://polyhaven.com/a/industrial_sunset_puresky
+Asphalt 03 by Charlotte Baglioni and Dario Barresi, https://polyhaven.com/a/asphalt_03
+Concrete Pavement and Grass Ground by Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement
+https://polyhaven.com/a/grass_ground
+Coast Sand 01 and White Plaster 02 by Rob Tuytel
+https://polyhaven.com/a/coast_sand_01
+https://polyhaven.com/a/white_plaster_02
+Palm Tree Bark by Dimitrios Savva and Rico Cilliers
+https://polyhaven.com/a/palm_tree_bark
+
+Additional models by tevy, CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Adobe House https://tevy.dev/models/adobe-house/v1/lod1.glb
+Agave Rosette https://tevy.dev/models/agave-rosette/v1/lod1.glb
+Aircraft Hangar https://tevy.dev/models/aircraft-hangar/v2/lod1.glb
+Apartment Block https://tevy.dev/models/apartment-block/v2/lod1.glb
+Furnished Apartment Room https://tevy.dev/models/apartment-room/v2/lod1.glb
+Banana Plant https://tevy.dev/models/banana-plant/v1/lod1.glb
+Beach Umbrella https://tevy.dev/models/beach-umbrella/v1/lod1.glb
+Bird of Paradise Plant https://tevy.dev/models/bird-of-paradise-plant/v1/lod1.glb
+City Street Lamp https://tevy.dev/models/city-street-lamp/v1/lod1.glb
+Classic 1970s Coupe https://tevy.dev/models/classic-coupe/v1/lod0.glb
+Corner Shop Block https://tevy.dev/models/corner-shop-block/v2/lod1.glb
+Cyclist https://tevy.dev/models/cyclist/v1/lod1.glb
+Dog Walker https://tevy.dev/models/dog-walker/v1/lod1.glb
+Family Sedan https://tevy.dev/models/family-sedan/v1/lod1.glb
+Fire Hydrant https://tevy.dev/models/fire-hydrant/v1/lod1.glb
+Five-Door Hatchback https://tevy.dev/models/hatchback/v1/lod0.glb
+Hiker https://tevy.dev/models/hiker/v1/lod1.glb
+Common Juniper https://tevy.dev/models/juniper-shrub/v1/lod1.glb
+Korean Apartment Tower https://tevy.dev/models/korean-apartment-tower/v1/lod1.glb
+Lifeguard Tower https://tevy.dev/models/lifeguard-tower/v2/lod1.glb
+Light Helicopter https://tevy.dev/models/light-helicopter/v1/lod1.glb
+Twin-Jet Airliner https://tevy.dev/models/narrowbody-airliner/v1/lod1.glb
+Olive Tree https://tevy.dev/models/olive-tree/v1/lod2.glb
+Park Bench https://tevy.dev/models/park-bench/v1/lod1.glb
+Police Patrol Car https://tevy.dev/models/police-car/v1/lod0.glb
+Potted Houseplant https://tevy.dev/models/potted-houseplant/v1/lod1.glb
+Road Worker https://tevy.dev/models/road-worker/v1/lod1.glb
+Sailing Yacht https://tevy.dev/models/sailing-yacht/v1/lod1.glb
+Scots Pine https://tevy.dev/models/scots-pine/v1/lod2.glb
+Skyscraper Kit https://tevy.dev/models/skyscraper-kit/v2/lod1.glb
+Speedboat https://tevy.dev/models/speedboat/v1/lod1.glb
+Step-Through Shopping Bicycle https://tevy.dev/models/step-through-shopping-bicycle/v1/lod1.glb
+Storefront Base Module https://tevy.dev/models/storefront-module/v2/lod1.glb
+Street Gully Grate https://tevy.dev/models/street-gully-grate/v1/lod1.glb
+Street Recycling Bin https://tevy.dev/models/street-recycling-bin/v1/lod1.glb
+Mid-Size SUV https://tevy.dev/models/suv/v1/lod0.glb
+Tree Fern https://tevy.dev/models/tree-fern/v1/lod1.glb
+
+Sounds generated with Sound.
+Draco (Google) is distributed under Apache 2.0.
+Basis Universal (Binomial LLC) and Rapier (@dimforge/rapier3d-compat) use the Apache 2.0 license below.
+Meshoptimizer, Copyright (C) 2016-2024, by Arseny Kapoulkine, distributed under the MIT license included with Three.js above.
